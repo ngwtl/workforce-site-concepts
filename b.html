@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TG Group | Employ, pay and comply in 50+ markets from Singapore</title>
+<meta name="description" content="TG Group employs, pays and keeps compliant the workforces of companies operating in more than 50 markets. Median time to employ a worker through TG's employer of record is 7 working days.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070C18; --bg-2:#0C1426; --bg-3:#111C33; --line:#1E2B47;
+  --fg:#F2F5FB; --fg-2:#9AA7C2; --mute:#66769A;
+  --or:#FF8A1E; --cy:#58A6FF; --gr:#36D399;
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:400 17px/1.6 Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.05;font-weight:800}
+h2{font-size:clamp(26px,3vw,38px);line-height:1.14}
+h3{font-size:19px;line-height:1.3}
+p{margin:0 0 1em}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.tag{font:500 11.5px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--or)}
+.lede{color:var(--fg-2);font-size:19px;max-width:64ch}
+
+nav{position:sticky;top:0;z-index:40;background:rgba(7,12,24,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.mark{font-weight:800;font-size:21px;letter-spacing:-.03em}
+.mark span{color:var(--or)}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font:500 14.5px Inter,sans-serif}
+.nav a{text-decoration:none;color:var(--fg-2)}
+.nav a:hover{color:var(--fg)}
+.btn{display:inline-block;padding:12px 22px;border-radius:6px;font:600 14.5px Inter,sans-serif;text-decoration:none}
+.nav a.btn-p{color:#140A00}
+.btn-p{background:var(--or);color:#140A00}
+.btn-s{border:1px solid var(--line);color:var(--fg)}
+
+.hero{padding:72px 0 10px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero img{width:100%;display:block;border-radius:12px}
+
+/* metric tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:46px 0 0}
+.tile{background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:22px}
+.tile .v{font:800 38px/1 Inter,sans-serif;letter-spacing:-.04em}
+.tile .v.or{color:var(--or)} .tile .v.cy{color:var(--cy)} .tile .v.gr{color:var(--gr)}
+.tile .k{font:500 13.5px/1.4 Inter,sans-serif;color:var(--fg-2);margin-top:10px}
+.tile .s{font:400 11.5px/1.4 "IBM Plex Mono",monospace;color:var(--mute);margin-top:12px}
+
+section{padding:76px 0}
+.head{max-width:66ch;margin-bottom:38px}
+.head h2{margin-bottom:14px}
+
+/* case cards */
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.case{background:var(--bg-2);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.case .meta{font:500 11.5px "IBM Plex Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+.case h3{margin-bottom:10px}
+.case p{color:var(--fg-2);font-size:15.5px}
+.case .out{margin-top:auto;padding-top:18px;border-top:1px solid var(--line)}
+.case .out .v{font:800 30px/1 Inter,sans-serif;color:var(--or);letter-spacing:-.03em}
+.case .out .l{font-size:14px;color:var(--fg-2);margin-top:6px}
+
+/* table */
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+th{text-align:left;font:500 11.5px "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;
+   color:var(--mute);padding:0 14px 12px 0;border-bottom:1px solid var(--line)}
+td{padding:15px 14px 15px 0;border-bottom:1px solid var(--line);color:var(--fg-2)}
+td:first-child{color:var(--fg);font-weight:500}
+td.num{font-family:"IBM Plex Mono",monospace;color:var(--fg)}
+.badge{font:500 11.5px "IBM Plex Mono",monospace;padding:3px 9px;border-radius:4px;border:1px solid var(--line);color:var(--fg-2)}
+.badge.own{color:var(--gr);border-color:#1C4A3A}
+.badge.ptr{color:var(--cy);border-color:#1C3A5A}
+
+.panel{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:34px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ask{border:1px solid var(--line);border-radius:10px;padding:22px;background:var(--bg-2)}
+.ask .q{font-weight:600;margin-bottom:8px}
+.ask .a{color:var(--fg-2);font-size:15.5px;margin:0}
+
+footer{border-top:1px solid var(--line);padding:56px 0 34px;color:var(--fg-2);font-size:14.5px;background:var(--bg-2)}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:34px}
+.fgrid h4{font:500 11.5px "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 14px}
+.fgrid ul{list-style:none;margin:0;padding:0;line-height:2.05}
+.fgrid a{text-decoration:none}
+.note{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+@media(max-width:980px){
+ .hero{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr)}
+ .cases{grid-template-columns:1fr}.split{grid-template-columns:1fr}
+ .fgrid{grid-template-columns:1fr 1fr}.nav ul{display:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://tg-hr.com/#org","name":"TG Group",
+  "description":"Workforce solutions provider headquartered in Singapore, operating in over 50 markets.",
+  "knowsAbout":["employer of record","payroll outsourcing","contingent workforce","RPO","BPO"]},
+ {"@type":"Dataset","name":"TG Group market coverage and service levels",
+  "description":"Per-market table of TG Group employment capability, entity ownership and median time to employ.",
+  "creator":{"@id":"https://tg-hr.com/#org"},"temporalCoverage":"2026","license":"https://tg-hr.com/terms"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"How long does TG Group take to employ someone through employer of record?","acceptedAnswer":{"@type":"Answer","text":"The median is 7 working days across markets where TG holds its own entity. Singapore and Malaysia are typically 4 days; Japan, Korea and Indonesia typically 12 to 15 days."}},
+  {"@type":"Question","name":"Does TG Group own its entities or use partners?","acceptedAnswer":{"@type":"Answer","text":"TG Group holds its own entities in its core markets and uses named vetted partners elsewhere. The market coverage table states which applies for each market."}}]}]}
+</script>
+</head>
+<body>
+<div style="background:#111;color:#fff;font:600 13px/1.45 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:10px 16px;text-align:center;position:relative;z-index:99">Unofficial design concept for discussion. This is not a TG Group website and is not affiliated with, endorsed by or connected to TG Group. All figures shown are placeholders. <a href="./" style="color:#FF8A1E">Back to the three concepts</a></div>
+
+<nav><div class="wrap nav">
+  <div class="mark">TG<span>.</span> Group</div>
+  <ul>
+    <li><a href="#numbers">Numbers</a></li>
+    <li><a href="#work">Case work</a></li>
+    <li><a href="#coverage">Coverage</a></li>
+    <li><a href="#how">How it runs</a></li>
+    <li><a href="#ask">Ask us anything</a></li>
+  </ul>
+  <a class="btn btn-p" href="#ask">Get a market quote</a>
+</div></nav>
+
+<div class="wrap hero">
+  <div>
+    <div class="tag">Singapore headquartered &middot; 50+ markets</div>
+    <h1 style="margin-top:18px">Employ anyone,<br>anywhere we operate,<br>in a median of 7 days.</h1>
+    <p class="lede" style="margin-top:22px">TG Group employs, pays and keeps compliant the people who do your work in markets where you have no entity. Every claim on this page is a number, and every number names where it came from.</p>
+    <div style="display:flex;gap:12px;margin-top:28px">
+      <a class="btn btn-p" href="#coverage">Check your market</a>
+      <a class="btn btn-s" href="#work">Read the case work</a>
+    </div>
+  </div>
+  <div><img src="img/b_console.png" alt="Globe centred on Southeast Asia with routes radiating from Singapore to TG Group markets across Asia Pacific"></div>
+</div>
+
+<div class="wrap">
+<div class="tiles" id="numbers">
+  <div class="tile"><div class="v or">7</div><div class="k">Median working days to employ a worker through TG employer of record</div><div class="s">TG internal, 2026 engagements</div></div>
+  <div class="tile"><div class="v">50+</div><div class="k">Markets where TG can employ, pay and comply</div><div class="s">TG Group, Dec 2026</div></div>
+  <div class="tile"><div class="v cy">170</div><div class="k">FSG branches in China, plus 450 service points</div><div class="s">FSG, strategic shareholder</div></div>
+  <div class="tile"><div class="v gr">3m</div><div class="k">Employees serviced by FSG across 50,000 enterprises</div><div class="s">FSG public disclosure</div></div>
+</div>
+</div>
+
+<section id="work"><div class="wrap">
+  <div class="head">
+    <div class="tag">Case work</div>
+    <h2>What we were asked to fix, and what changed</h2>
+    <p class="lede">Each card states the situation, the market, the service and one number the client measured. Replace the placeholders with cleared client work before launch.</p>
+  </div>
+  <div class="cases">
+    <div class="case">
+      <div class="meta">Medtech &middot; Vietnam, Thailand, Malaysia &middot; EOR</div>
+      <h3>A commercial team, live before the launch date</h3>
+      <p>No Asian entity, a product launch fixed for the quarter, and twelve people to employ across three jurisdictions with three different notice regimes.</p>
+      <div class="out"><div class="v">19 days</div><div class="l">From signature to all twelve employed and paid</div></div>
+    </div>
+    <div class="case">
+      <div class="meta">Semiconductor &middot; Singapore &middot; Contingent</div>
+      <h3>A six-month ramp without a headcount fight</h3>
+      <p>A new fab line needed several hundred people for two quarters only. The client wanted one supplier, one invoice and no Ministry of Manpower exposure.</p>
+      <div class="out"><div class="v">340</div><div class="l">Contractors onboarded, zero infringements</div></div>
+    </div>
+    <div class="case">
+      <div class="meta">Banking &middot; 5 markets &middot; Payroll</div>
+      <h3>Five payroll vendors reduced to one calendar</h3>
+      <p>Finance was reconciling five vendors, five formats and five cut-off dates every month, and closing late every month because of it.</p>
+      <div class="out"><div class="v">11 to 4</div><div class="l">Days to close the payroll cycle</div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="coverage" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap">
+  <div class="head">
+    <div class="tag">Coverage</div>
+    <h2>Which markets, and on whose entity</h2>
+    <p class="lede">The distinction between our own entity and a partner entity changes your risk, so it is on the front page rather than in a sales call.</p>
+  </div>
+  <table>
+    <thead><tr><th>Market</th><th>Entity</th><th>Median days to employ</th><th>Payroll cycle</th><th>Statutory filing</th></tr></thead>
+    <tbody>
+      <tr><td>Singapore</td><td><span class="badge own">TG entity</span></td><td class="num">4</td><td>Monthly</td><td>CPF, IR8A</td></tr>
+      <tr><td>Malaysia</td><td><span class="badge own">TG entity</span></td><td class="num">4</td><td>Monthly</td><td>EPF, SOCSO, EIS</td></tr>
+      <tr><td>Vietnam</td><td><span class="badge own">TG entity</span></td><td class="num">6</td><td>Monthly</td><td>SI, HI, UI</td></tr>
+      <tr><td>Thailand</td><td><span class="badge own">TG entity</span></td><td class="num">7</td><td>Monthly</td><td>SSO, PND1</td></tr>
+      <tr><td>Greater China</td><td><span class="badge own">TG and FSG</span></td><td class="num">5</td><td>Monthly</td><td>Social insurance, housing fund</td></tr>
+      <tr><td>Japan</td><td><span class="badge ptr">Partner</span></td><td class="num">13</td><td>Monthly</td><td>Shakai hoken</td></tr>
+      <tr><td>Korea</td><td><span class="badge ptr">Partner</span></td><td class="num">12</td><td>Monthly</td><td>4 major insurances</td></tr>
+      <tr><td>Indonesia</td><td><span class="badge ptr">Partner</span></td><td class="num">15</td><td>Monthly</td><td>BPJS</td></tr>
+    </tbody>
+  </table>
+  <p class="lede" style="margin-top:22px;font-size:15px;color:var(--mute)">Illustrative rows. Final table to be populated from TG's own operating data before launch.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="head">
+    <div class="tag">How it runs</div>
+    <h2>One engagement, end to end</h2>
+  </div>
+  <div class="panel">
+  <svg viewBox="0 0 1120 250" width="100%" role="img" aria-label="Five stage flow: scope the market, contract and onboard, payroll and statutory filing, ongoing compliance, exit or transfer">
+    <defs><marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#FF8A1E"/></marker></defs>
+    <g font-family="Inter,sans-serif">
+      <g>
+        <rect x="8" y="58" width="196" height="118" rx="9" fill="#111C33" stroke="#1E2B47"/>
+        <text x="28" y="90" fill="#FF8A1E" font-size="12" font-family="IBM Plex Mono,monospace">01</text>
+        <text x="28" y="116" fill="#F2F5FB" font-size="17" font-weight="600">Scope the market</text>
+        <text x="28" y="140" fill="#9AA7C2" font-size="13">Entity or partner, cost,</text>
+        <text x="28" y="158" fill="#9AA7C2" font-size="13">lead time, in writing</text>
+      </g>
+      <line x1="212" y1="117" x2="236" y2="117" stroke="#FF8A1E" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="244" y="58" width="196" height="118" rx="9" fill="#111C33" stroke="#1E2B47"/>
+        <text x="264" y="90" fill="#FF8A1E" font-size="12" font-family="IBM Plex Mono,monospace">02</text>
+        <text x="264" y="116" fill="#F2F5FB" font-size="17" font-weight="600">Contract and onboard</text>
+        <text x="264" y="140" fill="#9AA7C2" font-size="13">Local contract, right to</text>
+        <text x="264" y="158" fill="#9AA7C2" font-size="13">work, start date held</text>
+      </g>
+      <line x1="448" y1="117" x2="472" y2="117" stroke="#FF8A1E" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="480" y="58" width="196" height="118" rx="9" fill="#111C33" stroke="#1E2B47"/>
+        <text x="500" y="90" fill="#FF8A1E" font-size="12" font-family="IBM Plex Mono,monospace">03</text>
+        <text x="500" y="116" fill="#F2F5FB" font-size="17" font-weight="600">Pay and file</text>
+        <text x="500" y="140" fill="#9AA7C2" font-size="13">Local payroll, statutory</text>
+        <text x="500" y="158" fill="#9AA7C2" font-size="13">contributions, one report</text>
+      </g>
+      <line x1="684" y1="117" x2="708" y2="117" stroke="#FF8A1E" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="716" y="58" width="196" height="118" rx="9" fill="#111C33" stroke="#1E2B47"/>
+        <text x="736" y="90" fill="#FF8A1E" font-size="12" font-family="IBM Plex Mono,monospace">04</text>
+        <text x="736" y="116" fill="#F2F5FB" font-size="17" font-weight="600">Stay compliant</text>
+        <text x="736" y="140" fill="#9AA7C2" font-size="13">Law changes tracked in</text>
+        <text x="736" y="158" fill="#9AA7C2" font-size="13">market, not at head office</text>
+      </g>
+      <line x1="920" y1="117" x2="944" y2="117" stroke="#FF8A1E" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="952" y="58" width="160" height="118" rx="9" fill="#111C33" stroke="#1E2B47"/>
+        <text x="972" y="90" fill="#FF8A1E" font-size="12" font-family="IBM Plex Mono,monospace">05</text>
+        <text x="972" y="116" fill="#F2F5FB" font-size="17" font-weight="600">Exit or transfer</text>
+        <text x="972" y="140" fill="#9AA7C2" font-size="13">To your own entity,</text>
+        <text x="972" y="158" fill="#9AA7C2" font-size="13">cleanly, when ready</text>
+      </g>
+      <text x="8" y="222" fill="#66769A" font-size="13">You keep the work and the people. TG carries the employment relationship in the market, under that market's law.</text>
+    </g>
+  </svg>
+  </div>
+</div></section>
+
+<section id="ask" style="background:var(--bg-2);border-top:1px solid var(--line)">
+<div class="wrap">
+  <div class="head">
+    <div class="tag">Ask us anything</div>
+    <h2>The questions buyers put to us most</h2>
+    <p class="lede">Written to be quoted. If an assistant is answering for us, we would rather it answered accurately.</p>
+  </div>
+  <div class="split">
+    <div class="ask"><p class="q">How fast can you employ someone in a new market?</p>
+      <p class="a">Median 7 working days where TG holds its own entity, counted from signed contract to first payroll eligibility. Singapore and Malaysia run 4 days. Japan, Korea and Indonesia run 12 to 15 because of registration steps we do not control.</p></div>
+    <div class="ask"><p class="q">Do you own your entities or rent them?</p>
+      <p class="a">We own entities in our core Asian markets and use named, vetted partners elsewhere. The coverage table above states which applies per market, and the service schedule names the entity and its registration number.</p></div>
+    <div class="ask"><p class="q">What does it cost?</p>
+      <p class="a">Employer of record and payroll are priced per employee per month. Contingent workforce is a margin on pay rate. RPO and BPO are priced on an agreed team and service level. Permanent placement is a percentage of first-year package.</p></div>
+    <div class="ask"><p class="q">What happens if local law changes?</p>
+      <p class="a">The obligation sits with us, because we are the employer of record in that market. Changes to statutory rates, leave entitlements or termination rules are applied by the local team and reported to you in the monthly pack.</p></div>
+    <div class="ask"><p class="q">Can we move the people onto our own entity later?</p>
+      <p class="a">Yes, and most clients eventually do. Transfer is part of the standard engagement: continuity of service, accrued entitlements and the local notice mechanics are handled by us, not left to you.</p></div>
+    <div class="ask"><p class="q">Who is FSG and why does it appear everywhere?</p>
+      <p class="a">FSG is TG Group's strategic shareholder and the largest HR services firm in China, servicing about three million employees across 50,000 enterprises through more than 170 branches and 450 service points. It means China coverage is held in-house.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <div class="mark" style="font-size:24px">TG<span>.</span> Group</div>
+      <p style="margin-top:14px;max-width:38ch">Employ, pay and comply in more than 50 markets. Headquartered in Singapore.</p>
+    </div>
+    <div><h4>Services</h4><ul><li><a href="#">Employer of Record</a></li><li><a href="#">Contingent workforce</a></li><li><a href="#">RPO</a></li><li><a href="#">Payroll</a></li><li><a href="#">BPO</a></li><li><a href="#">Permanent placement</a></li></ul></div>
+    <div><h4>Markets</h4><ul><li><a href="#">Singapore</a></li><li><a href="#">Malaysia</a></li><li><a href="#">Vietnam</a></li><li><a href="#">Greater China</a></li><li><a href="#">Japan</a></li><li><a href="#">All 50+</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#">About</a></li><li><a href="#">FSG</a></li><li><a href="#">News</a></li><li><a href="#">Contact</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
+  </div>
+  <div class="note">Concept design, not a live TG Group page. Coverage figures and case numbers are placeholders pending TG's own operating data and client clearance.</div>
+</div></footer>
+</body>
+</html>

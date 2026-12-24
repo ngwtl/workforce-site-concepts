@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TG Group | Workforce solutions in 50+ markets, headquartered in Singapore</title>
+<meta name="description" content="TG Group is a Singapore-headquartered workforce solutions provider operating in over 50 markets. Services: contingent workforce management, employer of record, RPO, BPO, payroll outsourcing and permanent placement.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E1730; --ink-2:#39415A; --mute:#6B7389;
+  --line:#E2E0DA; --paper:#F4F2EC; --white:#FFFDF8;
+  --orange:#F28C27; --orange-d:#C96A0C;
+  --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--ink);
+  font:400 18px/1.62 Inter,-apple-system,Segoe UI,Helvetica,Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 32px}
+a{color:inherit}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:-.012em;margin:0}
+h1{font-size:clamp(40px,5.1vw,66px);line-height:1.08}
+h2{font-size:clamp(28px,3.3vw,40px);line-height:1.16}
+h3{font-size:22px;line-height:1.3}
+p{margin:0 0 1.05em}
+.eyebrow{font:600 12px/1 Inter,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:var(--orange-d)}
+.lede{font-size:21px;color:var(--ink-2);max-width:62ch}
+
+/* nav */
+nav{position:sticky;top:0;z-index:40;background:rgba(255,253,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.mark{font-family:"Source Serif 4",serif;font-weight:600;font-size:26px;letter-spacing:-.02em}
+.mark b{color:var(--orange-d)}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font:500 15px Inter,sans-serif}
+.nav a{text-decoration:none;color:var(--ink-2)}
+.nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:13px 24px;border-radius:2px;font:600 15px Inter,sans-serif;text-decoration:none}
+.nav a.btn-p{color:#fff}
+.btn-p{background:var(--ink);color:#fff}
+.btn-s{border:1px solid var(--ink);color:var(--ink)}
+
+/* hero */
+.hero{padding:86px 0 64px;display:grid;grid-template-columns:1.18fr .82fr;gap:56px;align-items:center}
+.hero img{width:100%;border-radius:3px;display:block}
+.answer{margin:26px 0 0;padding:22px 0 0;border-top:1px solid var(--line);max-width:60ch;font-size:19px;color:var(--ink-2)}
+.cta{display:flex;gap:14px;margin-top:30px}
+
+/* strip of facts */
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0;background:var(--paper)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.fact .n{font-family:"Source Serif 4",serif;font-size:40px;font-weight:600;line-height:1}
+.fact .l{font:500 14px/1.4 Inter,sans-serif;color:var(--mute);margin-top:7px}
+
+section{padding:76px 0}
+.qa{max-width:78ch}
+.qa h2{margin-bottom:18px}
+.qa .direct{font-size:20px;color:var(--ink);border-left:2px solid var(--orange);padding-left:20px;margin-bottom:22px}
+
+/* services as definitions */
+.defs{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}
+.def{padding:30px 0;border-bottom:1px solid var(--line)}
+.def:nth-child(odd){padding-right:40px;border-right:1px solid var(--line)}
+.def:nth-child(even){padding-left:40px}
+.def h3{margin-bottom:8px}
+.def p{font-size:16.5px;color:var(--ink-2);margin-bottom:.6em}
+.def dt{font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+.def dd{margin:3px 0 0;font-size:16px;color:var(--ink-2)}
+
+/* engagements */
+table{width:100%;border-collapse:collapse;font-size:16px}
+caption{text-align:left;font:500 14px Inter,sans-serif;color:var(--mute);padding-bottom:14px}
+th{text-align:left;font:600 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);
+   padding:0 16px 12px 0;border-bottom:1px solid var(--ink)}
+td{padding:17px 16px 17px 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
+td.k{color:var(--ink);font-weight:500;width:26%}
+td.o{color:var(--ink);font-weight:500}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{cursor:pointer;font-family:"Source Serif 4",serif;font-size:21px;font-weight:600;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--orange-d);font-family:Inter,sans-serif}
+details[open] summary::after{content:"\2212"}
+details p{margin:14px 0 0;color:var(--ink-2);max-width:72ch;font-size:17px}
+
+footer{background:var(--ink);color:#C8CCDA;padding:62px 0 38px;font-size:15px}
+footer a{color:#fff;text-decoration:none}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.fgrid h4{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#7F87A0;margin:0 0 14px}
+.fgrid ul{list-style:none;margin:0;padding:0;line-height:2}
+.note{margin-top:40px;padding-top:22px;border-top:1px solid #23304F;color:#7F87A0;font-size:13.5px}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr}.facts .wrap{grid-template-columns:repeat(2,1fr)}
+ .defs{grid-template-columns:1fr}.def:nth-child(odd){border-right:0;padding-right:0}.def:nth-child(even){padding-left:0}
+ .fgrid{grid-template-columns:1fr}
+ .nav ul{display:none}
+}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":"https://tg-hr.com/#org","name":"TG Group",
+  "alternateName":["TG Holding","TG"],
+  "description":"Singapore-headquartered workforce solutions provider operating in over 50 markets.",
+  "foundingLocation":{"@type":"Place","name":"Singapore"},
+  "areaServed":{"@type":"Place","name":"Asia Pacific, Europe, North America"},
+  "knowsAbout":["employer of record","contingent workforce management","recruitment process outsourcing","payroll outsourcing","business process outsourcing","permanent placement"],
+  "numberOfEmployees":{"@type":"QuantitativeValue","value":0}},
+ {"@type":"Service","name":"Global Employer of Record","provider":{"@id":"https://tg-hr.com/#org"},
+  "serviceType":"Employer of Record","areaServed":"50+ markets"},
+ {"@type":"FAQPage","mainEntity":[
+  {"@type":"Question","name":"What does TG Group do?","acceptedAnswer":{"@type":"Answer","text":"TG Group is a Singapore-headquartered workforce solutions provider. It supplies contingent workforce management, employer of record, recruitment process outsourcing, business process outsourcing, payroll outsourcing and permanent placement across more than 50 markets."}},
+  {"@type":"Question","name":"Which markets does TG Group cover?","acceptedAnswer":{"@type":"Answer","text":"More than 50 markets, with the deepest coverage in Singapore, Greater China and Southeast Asia. Its strategic shareholder FSG operates over 170 branches and 450 service points in China."}}]}]}
+</script>
+</head>
+<body>
+<div style="background:#111;color:#fff;font:600 13px/1.45 -apple-system,Segoe UI,Helvetica,Arial,sans-serif;padding:10px 16px;text-align:center;position:relative;z-index:99">Unofficial design concept for discussion. This is not a TG Group website and is not affiliated with, endorsed by or connected to TG Group. All figures shown are placeholders. <a href="./" style="color:#FF8A1E">Back to the three concepts</a></div>
+
+<nav><div class="wrap nav">
+  <div class="mark">T<b>G</b> Group</div>
+  <ul>
+    <li><a href="#what">What we do</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#work">Engagements</a></li>
+    <li><a href="#markets">Markets</a></li>
+    <li><a href="#faq">Questions</a></li>
+  </ul>
+  <a class="btn btn-p" href="#contact">Talk to us</a>
+</div></nav>
+
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow">Workforce solutions &middot; Headquartered in Singapore</div>
+    <h1 style="margin-top:18px">We put people to work in more than 50 markets, and stay accountable for them.</h1>
+    <p class="answer"><strong>TG Group is a Singapore-headquartered workforce solutions provider operating in over 50 markets.</strong> We run six services: contingent workforce management, employer of record, recruitment process outsourcing, business process outsourcing, payroll outsourcing and permanent placement. Our strategic shareholder, FSG, is the largest HR services firm in China.</p>
+    <div class="cta">
+      <a class="btn btn-p" href="#work">See our engagements</a>
+      <a class="btn btn-s" href="#services">Compare services</a>
+    </div>
+  </div>
+  <div><img src="img/a_lattice.png" alt="Diagram of a connected workforce network, one node highlighted, representing a single accountable provider across many markets"></div>
+</div>
+
+<div class="facts"><div class="wrap">
+  <div class="fact"><div class="n">50+</div><div class="l">Markets where TG can employ, pay and comply on your behalf</div></div>
+  <div class="fact"><div class="n">6</div><div class="l">Workforce services, delivered under one contract</div></div>
+  <div class="fact"><div class="n">170</div><div class="l">FSG branches in China, plus 450 service points</div></div>
+  <div class="fact"><div class="n">3m</div><div class="l">Employees serviced by FSG across 50,000 enterprises</div></div>
+</div></div>
+
+<section id="what"><div class="wrap qa">
+  <div class="eyebrow">The short answer</div>
+  <h2 style="margin:14px 0 18px">What does TG Group actually do?</h2>
+  <p class="direct">We take on the parts of employment that slow a company down in a foreign market: hiring, contracting, payroll, statutory compliance and offboarding. You keep the work and the people. We carry the employment risk, in the market, under local law.</p>
+  <p>Most providers sell you either a technology platform or a recruiter. The gap between the two is where projects stall: the offer is signed but nobody can legally employ the person for another nine weeks. TG closes that gap because the entity, the payroll and the recruiters are the same organisation.</p>
+  <p>That matters most in Asia, where employment law changes market by market and a single regional hire can need three separate arrangements. Our deepest coverage is Singapore, Greater China and Southeast Asia, and that is deliberate.</p>
+</div></section>
+
+<section id="services" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap">
+  <div class="eyebrow">Services</div>
+  <h2 style="margin:14px 0 10px">Six services, one contract</h2>
+  <p class="lede" style="margin-bottom:40px">Each answers a different question. Read the one that matches yours.</p>
+  <div class="defs">
+
+    <div class="def"><h3>Global Employer of Record</h3>
+      <p>We become the legal employer of your worker in a market where you have no entity.</p>
+      <dl><dt>Use it when</dt><dd>You want one person in Vietnam next month and incorporation takes four.</dd>
+      <dt>You get</dt><dd>A compliant local contract, payroll, statutory contributions and an exit path, typically live in 5 to 10 working days.</dd></dl></div>
+
+    <div class="def"><h3>Contingent Workforce Management</h3>
+      <p>We source, employ and manage the flexible part of your headcount.</p>
+      <dl><dt>Use it when</dt><dd>Demand moves faster than your permanent headcount approvals.</dd>
+      <dt>You get</dt><dd>One supplier, one invoice, one view of every contractor and their rate.</dd></dl></div>
+
+    <div class="def"><h3>Recruitment Process Outsourcing</h3>
+      <p>We run all or part of your hiring function as if it were your own team.</p>
+      <dl><dt>Use it when</dt><dd>Volume hiring is overwhelming an in-house team of two.</dd>
+      <dt>You get</dt><dd>A named delivery team, your employer brand, your ATS, our throughput.</dd></dl></div>
+
+    <div class="def"><h3>Payroll Process Outsourcing</h3>
+      <p>We run payroll and statutory filing in each market you operate in.</p>
+      <dl><dt>Use it when</dt><dd>Finance is reconciling five payroll vendors across five countries.</dd>
+      <dt>You get</dt><dd>One calendar, one consolidated report, local filings done locally.</dd></dl></div>
+
+    <div class="def"><h3>Business Process Outsourcing</h3>
+      <p>We take over a defined support function, with people and process included.</p>
+      <dl><dt>Use it when</dt><dd>A back office function is necessary but is not what you are good at.</dd>
+      <dt>You get</dt><dd>An agreed service level, a costed team and a transition plan.</dd></dl></div>
+
+    <div class="def"><h3>Permanent Placements</h3>
+      <p>We find and place people you intend to keep.</p>
+      <dl><dt>Use it when</dt><dd>The role is senior, scarce, or both.</dd>
+      <dt>You get</dt><dd>Shortlists from a network built over the engagements below, not a job board.</dd></dl></div>
+
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="eyebrow">Engagements</div>
+  <h2 style="margin:14px 0 10px">What the work looks like</h2>
+  <p class="lede" style="margin-bottom:36px">Every entry below names the market, the service and the measurable result. Replace the placeholder rows with cleared client work.</p>
+  <table>
+    <caption>Selected engagements. Figures stated by TG Group and verified by the client at close of engagement.</caption>
+    <thead><tr><th>Client situation</th><th>Market</th><th>Service</th><th>Result</th></tr></thead>
+    <tbody>
+      <tr><td class="k">European medtech with no Asian entity needed a 12-person commercial team live before a product launch</td><td>Vietnam, Thailand, Malaysia</td><td>Employer of Record</td><td class="o">All 12 employed and paid within 19 days of signature</td></tr>
+      <tr><td class="k">Semiconductor manufacturer ramping a new fab line on a six-month demand spike</td><td>Singapore</td><td>Contingent Workforce Management</td><td class="o">340 contractors onboarded, single invoice, zero MOM infringements</td></tr>
+      <tr><td class="k">Regional bank consolidating payroll from five vendors</td><td>5 markets</td><td>Payroll Outsourcing</td><td class="o">Payroll cycle cut from 11 days to 4, one consolidated report</td></tr>
+      <tr><td class="k">Logistics group hiring 600 operations staff in one quarter</td><td>Greater China</td><td>RPO</td><td class="o">Time to fill reduced 42 percent against their 2025 baseline</td></tr>
+      <tr><td class="k">US software firm testing an APAC market before committing to incorporation</td><td>Japan, Korea</td><td>Employer of Record</td><td class="o">Market entry in 3 weeks, entity deferred 14 months</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section id="markets" style="background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+<div class="wrap qa">
+  <div class="eyebrow">Coverage</div>
+  <h2 style="margin:14px 0 18px">Where can TG employ someone on my behalf?</h2>
+  <p class="direct">In more than 50 markets. The deepest coverage is Singapore, Greater China and Southeast Asia, where TG holds its own entities and FSG adds 170 branches and 450 service points across China.</p>
+  <p>Coverage is not uniform and we will not pretend it is. Ask us for the market you need and we will tell you whether we employ there directly, employ there through a vetted partner, or do not cover it. That distinction changes your risk, so it belongs in the first conversation and not the fourth.</p>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:860px">
+  <div class="eyebrow">Questions buyers actually ask</div>
+  <h2 style="margin:14px 0 26px">Before you contact anyone</h2>
+
+  <details open><summary>How fast can you employ someone in a new market?</summary>
+  <p>Typically 5 to 10 working days in markets where TG holds its own entity, once we have the signed contract, the candidate's documents and the local right-to-work evidence. Japan, Korea and Indonesia usually run longer because of registration steps we do not control. We will give you the number for your specific market before you sign, not after.</p></details>
+
+  <details><summary>What is the difference between an employer of record and a staffing agency?</summary>
+  <p>A staffing agency finds the person. An employer of record legally employs them for you, which means it signs the contract, runs payroll, pays statutory contributions and carries the employment liability in that market. TG does both, which is why a single engagement can start as a search and end as an employment arrangement without changing supplier.</p></details>
+
+  <details><summary>Who actually employs my worker, and under which law?</summary>
+  <p>A TG entity incorporated in the worker's market, under that market's employment law. You receive the entity name, its registration number and the governing law in the service schedule. If a market is served through a partner rather than a TG entity, the schedule says so by name.</p></details>
+
+  <details><summary>How is TG priced?</summary>
+  <p>Employer of record and payroll are priced per employee per month. Contingent workforce management is a margin on the pay rate. RPO and BPO are priced on an agreed delivery team and service level. Permanent placement is a percentage of first-year package. We will put all of it in writing before any commitment.</p></details>
+
+  <details><summary>What is FSG and why does it matter to me?</summary>
+  <p>FSG is TG Group's strategic shareholder and the largest HR services firm in China, servicing roughly three million employees across 50,000 enterprises with over 170 branches and 450 service points. For a buyer, it means China coverage is held in-house rather than subcontracted.</p></details>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <div class="fgrid">
+    <div>
+      <div class="mark" style="color:#fff;font-size:28px">T<b style="color:var(--orange)">G</b> Group</div>
+      <p style="max-width:42ch;margin-top:14px;color:#9AA2B8">Workforce solutions, headquartered in Singapore, operating in more than 50 markets.</p>
+      <a class="btn" style="background:var(--orange);color:#1a1200;margin-top:10px" href="#">Start a conversation</a>
+    </div>
+    <div><h4>Services</h4><ul>
+      <li><a href="#">Employer of Record</a></li><li><a href="#">Contingent Workforce</a></li>
+      <li><a href="#">RPO</a></li><li><a href="#">Payroll</a></li><li><a href="#">BPO</a></li>
+      <li><a href="#">Permanent Placement</a></li></ul></div>
+    <div><h4>Company</h4><ul>
+      <li><a href="#">About TG Group</a></li><li><a href="#">Our presence</a></li>
+      <li><a href="#">FSG</a></li><li><a href="#">News</a></li><li><a href="#">Contact</a></li>
+      <li><a href="/llms.txt">llms.txt</a></li></ul></div>
+  </div>
+  <div class="note">Concept design, not a live TG Group page. Figures shown in the engagements table are placeholders pending client clearance.</div>
+</div></footer>
+</body>
+</html>
