@@ -69,8 +69,22 @@ body.menu .drawer{transform:none}
 
 /* hero */
 .hero{padding:52px 0 20px;display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:start}
-.heroart{position:relative;border-radius:20px;overflow:hidden;background:var(--sand2)}
+.heroart{position:relative;border-radius:20px;overflow:hidden;background:var(--sand2);aspect-ratio:1.21/1}
 .heroart video{width:100%;height:auto}
+#map{width:100%;height:100%;display:block}
+#map .c{fill:#E3D8C4;stroke:#F7F1E6;stroke-width:1.1;transition:fill .35s var(--ease)}
+#map .c.cover{fill:#CDBEA2}
+#map .c.on{fill:var(--or)}
+#map .pin{fill:#241F18;transition:r .3s var(--ease),fill .3s var(--ease)}
+#map .pin.on{fill:var(--or)}
+#map .halo{fill:none;stroke:var(--or);stroke-width:2;opacity:0}
+#map .halo.on{opacity:1;animation:ping 1.6s var(--ease) infinite}
+@keyframes ping{0%{r:6;opacity:.75}100%{r:20;opacity:0}}
+.maplegend{position:absolute;left:14px;bottom:12px;background:rgba(255,252,246,.9);border:1px solid var(--line);
+ border-radius:30px;padding:7px 14px;font:600 11.5px Figtree,sans-serif;color:var(--ink2);display:flex;gap:7px;align-items:center}
+.maplegend .k{width:10px;height:10px;border-radius:3px;display:inline-block}
+.maplegend .k.own{background:var(--or)}
+.maplegend .k.ptr{background:#CDBEA2;margin-left:8px}
 .slot{position:relative;background:var(--sand2);border:1px dashed var(--line);border-radius:18px;
  display:flex;align-items:center;justify-content:center;text-align:center;color:var(--mute);
  font:600 12.5px/1.5 Figtree,sans-serif;letter-spacing:.06em;padding:18px}
@@ -245,12 +259,11 @@ footer a{color:#FFF7EA;text-decoration:none}
   </div>
   <div>
     <div class="heroart">
-      <video id="loop" autoplay muted loop playsinline poster="img/hero-poster.jpg">
-        <source src="img/hero-loop.webm" type="video/webm">
-        <source src="img/hero-loop.mp4" type="video/mp4">
-      </video>
+      <svg id="map" viewBox="1333 239 556 458" preserveAspectRatio="xMidYMid meet" role="img"
+           aria-label="Map of Asia Pacific showing the markets where TG Group employs, with the selected market highlighted"></svg>
+      <div class="maplegend"><span class="k own"></span>Own entity <span class="k ptr"></span>Named partner</div>
     </div>
-    <div class="slot" style="height:118px;margin-top:12px"><div><b>Photography slot</b>TG consultants at work, Singapore office. Replaces this panel.</div></div>
+    <div class="slot" style="height:112px;margin-top:12px"><div><b>Photography slot</b>TG consultants at work, Singapore office. Replaces this panel.</div></div>
   </div>
 </div>
 
@@ -383,7 +396,7 @@ footer a{color:#FFF7EA;text-decoration:none}
       <a class="btn" style="background:var(--or);color:#1a0d00;margin-top:6px" href="#">Tell us your market</a></div>
     <div><h4>Markets</h4><ul><li><a href="#">Singapore</a></li><li><a href="#">Malaysia</a></li><li><a href="#">Vietnam</a></li><li><a href="#">Thailand</a></li><li><a href="#">Greater China</a></li><li><a href="#">All 50+</a></li></ul></div>
     <div><h4>Services</h4><ul><li><a href="#">Employer of Record</a></li><li><a href="#">Contingent workforce</a></li><li><a href="#">RPO</a></li><li><a href="#">Payroll</a></li><li><a href="#">BPO</a></li><li><a href="#">Permanent placement</a></li></ul></div>
-    <div><h4>Company</h4><ul><li><a href="#">About TG</a></li><li><a href="#">FSG</a></li><li><a href="#">News</a></li><li><a href="#">Contact</a></li><li><a href="/llms.txt">llms.txt</a></li><li><a href="concepts.html">Earlier concepts</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#">About TG</a></li><li><a href="#">FSG</a></li><li><a href="#">News</a></li><li><a href="#">Contact</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
   </div>
   <div class="trust">
     <div class="slot"><div><b>Compliance slot</b>MOM Employment Agency licence number</div></div>
@@ -396,15 +409,57 @@ footer a{color:#FFF7EA;text-decoration:none}
 
 <script>
 const MARKETS = [
- {k:"Singapore",    e:"TG entity",     d:4,  c:"CPF for citizens and PRs, SDL",            w:"Pass quotas and the COMPASS framework for EP holders"},
- {k:"Malaysia",     e:"TG entity",     d:4,  c:"EPF, SOCSO, EIS",                          w:"Separate rules for foreign workers by sector"},
- {k:"Vietnam",      e:"TG entity",     d:6,  c:"Social, health and unemployment insurance", w:"Fixed term contract limits and renewal rules"},
- {k:"Thailand",     e:"TG entity",     d:7,  c:"Social Security Office, PND1 withholding",  w:"Work permit tied to one employer and location"},
- {k:"Greater China",e:"TG and FSG",    d:5,  c:"Social insurance and housing fund",         w:"Contribution bases differ by city, not province"},
- {k:"Japan",        e:"Named partner", d:13, c:"Shakai hoken, labour insurance",            w:"Dismissal is hard, so get the contract type right first"},
- {k:"Korea",        e:"Named partner", d:12, c:"The four major insurances",                 w:"Severance accrues from day one of year two"},
- {k:"Indonesia",    e:"Named partner", d:15, c:"BPJS health and employment",                w:"Registration steps are the usual source of delay"}
+ {k:"Singapore",    iso:"SGP", ll:[1.35,103.8],  own:1, e:"TG entity",     d:4,  c:"CPF for citizens and PRs, SDL",            w:"Pass quotas and the COMPASS framework for EP holders"},
+ {k:"Malaysia",     iso:"MYS", ll:[3.1,101.7],   own:1, e:"TG entity",     d:4,  c:"EPF, SOCSO, EIS",                          w:"Separate rules for foreign workers by sector"},
+ {k:"Vietnam",      iso:"VNM", ll:[16.0,107.5],  own:1, e:"TG entity",     d:6,  c:"Social, health and unemployment insurance", w:"Fixed term contract limits and renewal rules"},
+ {k:"Thailand",     iso:"THA", ll:[13.8,100.5],  own:1, e:"TG entity",     d:7,  c:"Social Security Office, PND1 withholding",  w:"Work permit tied to one employer and location"},
+ {k:"Greater China",iso:"CHN", ll:[31.2,112.0],  own:1, e:"TG and FSG",    d:5,  c:"Social insurance and housing fund",         w:"Contribution bases differ by city, not province"},
+ {k:"Japan",        iso:"JPN", ll:[35.7,139.7],  own:0, e:"Named partner", d:13, c:"Shakai hoken, labour insurance",            w:"Dismissal is hard, so get the contract type right first"},
+ {k:"Korea",        iso:"KOR", ll:[37.6,127.0],  own:0, e:"Named partner", d:12, c:"The four major insurances",                 w:"Severance accrues from day one of year two"},
+ {k:"Indonesia",    iso:"IDN", ll:[-6.2,106.8],  own:0, e:"Named partner", d:15, c:"BPJS health and employment",                w:"Registration steps are the usual source of delay"}
 ];
+// Natural Earth 110m, equirectangular, trimmed to 84N and 58S. Public domain.
+const PW=2000, PH=1000, LAT_T=84, LAT_B=-58;
+const px = (lon)=> (lon+180)/360*PW;
+const py = (lat)=> (LAT_T-lat)/(LAT_T-LAT_B)*PH;
+const map = document.getElementById('map');
+let mapReady = false;
+
+fetch('img/world.svg').then(r=>r.text()).then(t=>{
+  const doc = new DOMParser().parseFromString(t,'image/svg+xml');
+  map.appendChild(doc.getElementById('countries'));
+  const pins = doc.createElementNS('http://www.w3.org/2000/svg','g');
+  pins.setAttribute('id','pins');
+  MARKETS.forEach((m,i)=>{
+    const cc = map.querySelector('#c-'+m.iso);
+    if(cc) cc.classList.add('cover');
+    const x = px(m.ll[1]), y = py(m.ll[0]);
+    const halo = document.createElementNS('http://www.w3.org/2000/svg','circle');
+    halo.setAttribute('cx',x); halo.setAttribute('cy',y); halo.setAttribute('r',6);
+    halo.setAttribute('class','halo'); halo.dataset.i=i; pins.appendChild(halo);
+    const dot = document.createElementNS('http://www.w3.org/2000/svg','circle');
+    dot.setAttribute('cx',x); dot.setAttribute('cy',y); dot.setAttribute('r',4.2);
+    dot.setAttribute('class','pin'); dot.dataset.i=i;
+    dot.innerHTML = '<title>'+m.k+'</title>';
+    dot.style.cursor='pointer';
+    dot.addEventListener('click',()=>draw(i));
+    pins.appendChild(dot);
+  });
+  map.appendChild(pins);
+  mapReady = true;
+  paintMap(0);
+}).catch(()=>{ map.insertAdjacentHTML('beforeend',
+  '<text x="1611" y="470" text-anchor="middle" fill="#8C8172" font-size="22" font-family="Figtree,sans-serif">Map unavailable</text>'); });
+
+function paintMap(i){
+  if(!mapReady) return;
+  map.querySelectorAll('.c.on').forEach(e=>e.classList.remove('on'));
+  map.querySelectorAll('.pin.on,.halo.on').forEach(e=>e.classList.remove('on'));
+  const m = MARKETS[i];
+  const cc = map.querySelector('#c-'+m.iso);
+  if(cc) cc.classList.add('on');
+  map.querySelectorAll('[data-i="'+i+'"]').forEach(e=>e.classList.add('on'));
+}
 const pills = document.getElementById('pills'), panel = document.getElementById('panel');
 function draw(i){
   const m = MARKETS[i];
@@ -414,6 +469,7 @@ function draw(i){
     '<dl><div><dt>Typical lead time</dt><dd class="big">'+m.d+' days</dd></div>'+
     '<div><dt>Employer contributions</dt><dd>'+m.c+'</dd></div>'+
     '<div><dt>Watch for</dt><dd>'+m.w+'</dd></div></dl></div>';
+  paintMap(i);
 }
 MARKETS.forEach((m,i)=>{
   const b = document.createElement('button');
